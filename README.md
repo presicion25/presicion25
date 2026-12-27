@@ -19,7 +19,7 @@
 
 <h2>🤖 Claude Code Projects (Ongoing......)</h2>
 
-- <b>[Prompt Agent](https://presicion25.github.io/prompt-agent-2026/) 
+- <b>[Prompt Agent]([https://presicion25.github.io/prompt-agent-2026) 
 - <b>[Novel Genesis](https://github.com/presicion25/novel-genesis)
 - <b>[Claude Creator Ops](https://github.com/presicion25/claude-creator-ops)
 - <b>[Budget Dashboard](https://github.com/presicion25/budget-dashboard)
